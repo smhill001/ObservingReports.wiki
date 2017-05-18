@@ -8,3 +8,5 @@ Focused efforts around this repo could include:
 * Adding content to incomplete reports
 * Removing and consolidating analyses that are currently included in observing reports into their own topic and target centered reports
 * Adding content to databases and updating metadata fields
+
+Just a note on repo and disk quotas: [https://help.github.com/articles/what-is-my-disk-quota/](https://help.github.com/articles/what-is-my-disk-quota/)
